@@ -1,0 +1,15 @@
+[project]
+name = "crewai-projectc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "crewai>=0.186.1",
+    "crewai-tools>=0.71.0",
+    "langchain>=0.3.27",
+    "langchain-groq>=0.3.8",
+    "langchain-openai>=0.2.14",
+    "youtube-transcript-api==0.6.1",
+    "yt-dlp==2023.11.14",
+]
